@@ -39,7 +39,7 @@ export default function Navbar({ active }) {
           </a>
 
           {/* Desktop nav */}
-          <nav aria-label="Navigation principale" style={{ display: "flex", gap: ".05rem" }}
+          <nav aria-label="Primary navigation" style={{ display: "flex", gap: ".05rem" }}
             className="desktop-nav">
             {NAV_ITEMS.map(({ id, label }) => {
               const isActive = active === id;
@@ -59,7 +59,7 @@ export default function Navbar({ active }) {
 
           {/* Hamburger (mobile only) */}
           <button
-            aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
+            aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
             onClick={() => setOpen(!open)}
             className="hamburger"
@@ -105,7 +105,7 @@ export default function Navbar({ active }) {
         maxHeight: open ? "400px" : "0",
         transition: "max-height .35s cubic-bezier(.25,.46,.45,.94)",
       }} className="mobile-menu">
-        <nav aria-label="Navigation mobile" style={{ padding: "1rem 1.5rem 1.5rem", display: "flex", flexDirection: "column", gap: ".25rem" }}>
+        <nav aria-label="Mobile navigation" style={{ padding: "1rem 1.5rem 1.5rem", display: "flex", flexDirection: "column", gap: ".25rem" }}>
           {NAV_ITEMS.map(({ id, label }) => {
             const isActive = active === id;
             return (

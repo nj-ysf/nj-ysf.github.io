@@ -1,9 +1,9 @@
 export const NAV_ITEMS = [
-  { id: "about", label: "À propos" },
-  { id: "formation", label: "Formation" },
+  { id: "about", label: "About" },
+  { id: "formation", label: "Education" },
   { id: "experience", label: "Experience" },
-  { id: "skills", label: "Compétences" },
-  { id: "projects", label: "Projets" },
+  { id: "skills", label: "Skills" },
+  { id: "projects", label: "Projects" },
   { id: "contact", label: "Contact" },
 ];
 

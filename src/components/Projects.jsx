@@ -16,7 +16,7 @@ function RepoBtn({ url, isHov, isActive }) {
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Voir le dépôt GitHub (nouvel onglet)"
+      aria-label="View GitHub repository (opens in a new tab)"
       onClick={e => e.stopPropagation()}
       onMouseEnter={e => { e.stopPropagation(); setH(true); }}
       onMouseLeave={e => { e.stopPropagation(); setH(false); }}
@@ -54,11 +54,11 @@ export default function Projects() {
     <section id="projects" aria-labelledby="projects-heading">
       <div className="section-wrap">
         <FadeIn>
-          <Eyebrow>05 — Projets</Eyebrow>
-          <SectionHeading id="projects-heading">Projets académiques</SectionHeading>
+          <Eyebrow>05 — Projects</Eyebrow>
+          <SectionHeading id="projects-heading">Projects &amp; Achievements</SectionHeading>
         </FadeIn>
 
-        <ul style={{ listStyle:"none", display:"flex", flexDirection:"column", gap:0 }} aria-label="Projets">
+        <ul style={{ listStyle:"none", display:"flex", flexDirection:"column", gap:0 }} aria-label="Projects">
           {projects.map((p, i) => {
             const isActive = active === i;
             const isHov = hovered === i;

@@ -27,37 +27,21 @@ const ICONS = {
       <circle cx="4" cy="4" r="2"/>
     </svg>
   ),
-  instagram: (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" width="22" height="22" aria-hidden="true">
-      <rect x="2" y="2" width="20" height="20" rx="5"/>
-      <circle cx="12" cy="12" r="4"/>
-      <circle cx="17.5" cy="6.5" r=".5" fill="currentColor" stroke="none"/>
-    </svg>
-  ),
-  facebook: (
-    <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22" aria-hidden="true">
-      <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
-    </svg>
-  ),
 };
 
 /* ── Color per platform ─────────────────────────────────────────── */
 const PLATFORM_COLORS = {
   "E-mail":    { idle: "rgba(56,189,248,.12)",  active: "rgba(56,189,248,.22)",  border: "rgba(56,189,248,.35)",  text: "#38bdf8"  },
-  "Téléphone": { idle: "rgba(52,211,153,.1)",   active: "rgba(52,211,153,.2)",   border: "rgba(52,211,153,.35)",  text: "#34d399"  },
+  "Phone": { idle: "rgba(52,211,153,.1)",   active: "rgba(52,211,153,.2)",   border: "rgba(52,211,153,.35)",  text: "#34d399"  },
   "GitHub":    { idle: "rgba(255,255,255,.07)",  active: "rgba(255,255,255,.14)", border: "rgba(255,255,255,.3)",  text: "#f1f5f9"  },
   "LinkedIn":  { idle: "rgba(56,119,242,.12)",  active: "rgba(56,119,242,.22)",  border: "rgba(56,119,242,.4)",   text: "#6b9fff"  },
-  "Instagram": { idle: "rgba(240,96,144,.1)",   active: "rgba(240,96,144,.2)",   border: "rgba(240,96,144,.4)",   text: "#f06090"  },
-  "Facebook":  { idle: "rgba(59,130,246,.1)",   active: "rgba(59,130,246,.2)",   border: "rgba(59,130,246,.4)",   text: "#60a5fa"  },
 };
 
 const LINKS = [
   { label:"E-mail",    icon:"email",    value:profile.email,           href:`mailto:${profile.email}`,  ext:false },
-  { label:"Téléphone", icon:"phone",    value:profile.phone,            href:`tel:+212684706156`,         ext:false },
+  { label:"Phone", icon:"phone",    value:profile.phone,            href:`tel:+212684706156`,         ext:false },
   { label:"GitHub",    icon:"github",   value:profile.github.label,     href:profile.github.url,          ext:true  },
   { label:"LinkedIn",  icon:"linkedin", value:profile.linkedin.label,   href:profile.linkedin.url,        ext:true  },
-  { label:"Instagram", icon:"instagram",value:profile.instagram.label,  href:profile.instagram.url,       ext:true  },
-  { label:"Facebook",  icon:"facebook", value:profile.Facebook.label,   href:profile.Facebook.url,        ext:true  },
 ];
 
 /* ── Bubble icon card ───────────────────────────────────────────── */
@@ -148,51 +132,11 @@ export default function Contact() {
   return (
     <section id="contact" aria-labelledby="contact-heading">
       <div className="section-wrap" style={{ paddingBottom: "7rem" }}>
-        <FadeIn>
-          <Eyebrow>06 — Contact</Eyebrow>
-          <SectionHeading id="contact-heading">Prendre contact</SectionHeading>
-
-        </FadeIn>
-
-        {/* ── Bubble icons grid ── */}
-        <FadeIn delay={80}>
-          <div className="bubble-grid" style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(6, 1fr)",
-            gap: ".5rem",
-            background: "rgba(56,189,248,.02)",
-            border: "1px solid rgba(56,189,248,.08)",
-            borderRadius: "var(--radius)",
-            padding: ".75rem",
-            marginBottom: "1.5rem",
-          }}
-          role="list"
-          aria-label="Liens de contact et réseaux sociaux"
-          >
-            {LINKS.map((l, i) => (
-              <FadeIn key={l.label} delay={i * 60} style={{ display:"contents" }}>
-                <div role="listitem">
-                  <BubbleCard item={l} />
-                </div>
-              </FadeIn>
-            ))}
-          </div>
-        </FadeIn>
-
-        {/* Copy email */}
-        <FadeIn delay={400}>
-          <div className="contact-copy-row">
-          <GhostBtn onClick={copy}>
-            {copied ? "✓ Copié !" : "Copier l'e-mail"}
-          </GhostBtn>
-          </div>
-        </FadeIn>
-
         {/* Activities */}
-        <FadeIn delay={480}>
-          <div style={{ marginTop:"3.5rem", paddingTop:"2.5rem", borderTop:"1px solid rgba(56,189,248,.08)" }}>
+        <FadeIn delay={80}>
+          <div>
             <p style={{ fontFamily:"var(--font-mono)", fontSize:".65rem", letterSpacing:".14em", textTransform:"uppercase", color:"var(--accent)", marginBottom:"1.25rem" }}>
-              Activités &amp; distinctions
+              Activities &amp; Awards
             </p>
             <div style={{ display:"flex", flexDirection:"column", gap:".65rem" }}>
               {activities.map((a, i) => (
@@ -211,6 +155,42 @@ export default function Contact() {
                   </GlowCard>
                 </FadeIn>
               ))}
+            </div>
+          </div>
+        </FadeIn>
+
+        {/* Contact links */}
+        <FadeIn delay={400}>
+          <div style={{ marginTop:"3.5rem", paddingTop:"2.5rem", borderTop:"1px solid rgba(56,189,248,.08)" }}>
+            <FadeIn>
+              <Eyebrow>06 — Contact</Eyebrow>
+              <SectionHeading id="contact-heading">Get in touch</SectionHeading>
+            </FadeIn>
+            <div className="bubble-grid" style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(4, 1fr)",
+              gap: ".5rem",
+              background: "rgba(56,189,248,.02)",
+              border: "1px solid rgba(56,189,248,.08)",
+              borderRadius: "var(--radius)",
+              padding: ".75rem",
+              marginBottom: "1.5rem",
+            }}
+            role="list"
+            aria-label="Contact links"
+            >
+              {LINKS.map((l, i) => (
+                <FadeIn key={l.label} delay={i * 60} style={{ display:"contents" }}>
+                  <div role="listitem">
+                    <BubbleCard item={l} />
+                  </div>
+                </FadeIn>
+              ))}
+            </div>
+            <div className="contact-copy-row">
+              <GhostBtn onClick={copy}>
+                {copied ? "✓ Copied!" : "Copy email"}
+              </GhostBtn>
             </div>
           </div>
         </FadeIn>

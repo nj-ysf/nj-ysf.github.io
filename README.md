@@ -1,123 +1,128 @@
-# Naji Youssef — Portfolio React
+# Naji Youssef — React Portfolio
 
-Portfolio personnel interactif construit avec **React 18** + **Vite 5**.  
-Aucune dépendance UI externe — CSS-in-JS pur via des styles inline React.
+An interactive personal portfolio built with **React 18** and **Vite 5**. It uses no external UI dependencies; the interface is styled with inline React styles and CSS.
 
 ---
 
-## 🚀 Démarrage rapide
+## Quick Start
 
 ```bash
-# 1. Installer les dépendances
+# 1. Install dependencies
 npm install
 
-# 2. Lancer le serveur de développement
+# 2. Start the development server
 npm run dev
 # → http://localhost:5173
 
-# 3. Build de production
+# 3. Create a production build
 npm run build
 
-# 4. Prévisualiser le build
+# 4. Preview the production build
 npm run preview
 ```
 
 ---
 
-## 📁 Structure du projet
+## Project Structure
 
-```
+```text
 naji-portfolio/
-├── index.html                  # Point d'entrée HTML
-├── vite.config.js              # Configuration Vite
+├── index.html                  # HTML entry point
+├── vite.config.js              # Vite configuration
 ├── package.json
 │
 └── src/
-    ├── main.jsx                # Bootstrap React
-    ├── App.jsx                 # Assemblage des sections
+    ├── main.jsx                # React bootstrap
+    ├── App.jsx                 # Page sections
     │
     ├── data/
-    │   └── portfolio.js        # ✏️  TOUTES vos données (éditer ici)
+    │   └── portfolio.js        # Portfolio content (edit this file)
     │
     ├── constants/
-    │   └── nav.js              # Items de navigation
+    │   └── nav.js              # Navigation items
     │
     ├── hooks/
-    │   └── useAnimations.js    # Hooks réutilisables (fadeIn, counter, typewriter…)
+    │   └── useAnimations.js    # Reusable fade-in, counter, and typewriter hooks
     │
     ├── styles/
-    │   └── globals.css         # Variables CSS + keyframes globaux
+    │   └── globals.css         # CSS variables and global keyframes
     │
     └── components/
-        ├── UI.jsx              # Primitives : FadeIn, Pill, Btn, HoverCard…
-        ├── Navbar.jsx          # Barre de navigation sticky + active tracking
-        ├── Hero.jsx            # Section d'accueil (photo, typewriter, stats)
-        ├── Formation.jsx       # Timeline académique accordion
-        ├── Skills.jsx          # Onglets de compétences + langues
-        ├── Projects.jsx        # Grille de projets expand/collapse
-        ├── Contact.jsx         # Liens de contact + activités
-        └── Footer.jsx          # Pied de page
+        ├── UI.jsx              # Shared UI primitives
+        ├── Navbar.jsx          # Sticky navigation and active-section tracking
+        ├── Hero.jsx            # Intro, photo, typewriter, and statistics
+        ├── Formation.jsx       # Expandable education timeline
+        ├── Skills.jsx          # Skill tabs and spoken languages
+        ├── Projects.jsx        # Expandable project list
+        ├── Contact.jsx         # Contact links and activities
+        └── Footer.jsx          # Page footer
 ```
 
 ---
 
-## ✏️ Personnaliser le contenu
+## Customize the Content
 
-Tout le contenu est centralisé dans **`src/data/portfolio.js`** :
+Portfolio content is stored in **`src/data/portfolio.js`**:
 
-| Export         | Description                              |
-|----------------|------------------------------------------|
-| `PHOTO`        | Photo de profil (base64 ou URL externe)  |
-| `profile`      | Nom, rôle, email, téléphone, GitHub…    |
-| `formation`    | Diplômes et formations                   |
-| `skills`       | Compétences par catégorie                |
-| `skillColors`  | Couleur de pill par catégorie            |
-| `projects`     | Projets avec description et tags         |
-| `languages`    | Langues et niveaux                       |
-| `activities`   | Activités et distinctions                |
+| Export | Description |
+|---|---|
+| `PHOTO` | Profile photo as base64 data or an external URL |
+| `profile` | Name, role, email, phone, GitHub, and summary statistics |
+| `formation` | Education history |
+| `experience` | Professional experience |
+| `skills` | Skills grouped by category |
+| `skillColors` | Color for each skill category |
+| `projects` | Projects, descriptions, tags, and repository links |
+| `languages` | Spoken languages and proficiency levels |
+| `activities` | Activities and awards |
 
-### Remplacer la photo
+### Replace the Profile Photo
 
-Remplacez la valeur de `PHOTO` par une URL :
+Set `PHOTO` to an image URL:
 
 ```js
-export const PHOTO = "https://example.com/ma-photo.jpg";
-// ou gardez le base64 actuel
+export const PHOTO = "https://example.com/profile-photo.jpg";
 ```
+
+You can also keep the current base64 image.
 
 ---
 
-## 🎨 Modifier les couleurs
+## Change the Colors
 
-Éditez les variables CSS dans `src/styles/globals.css` :
+Edit the CSS variables in `src/styles/globals.css`:
 
 ```css
 :root {
-  --accent:  #38bdf8;   /* bleu principal */
-  --green:   #34d399;   /* vert (badge disponible) */
-  --accent2: #818cf8;   /* violet (tags projets) */
-  --bg:      #0a0f1e;   /* fond */
+  --accent:  #38bdf8;   /* primary blue */
+  --green:   #34d399;   /* availability badge */
+  --accent2: #818cf8;   /* project tags */
+  --bg:      #0a0f1e;   /* background */
 }
 ```
 
 ---
 
-## 🌐 Déploiement
+## Deployment
 
-### Vercel (recommandé)
+### Vercel
+
 ```bash
 npm i -g vercel
 vercel
 ```
 
 ### Netlify
+
 ```bash
 npm run build
-# Glissez le dossier dist/ sur netlify.com/drop
+# Upload the dist/ folder to netlify.com/drop
 ```
 
 ### GitHub Pages
+
+The GitHub Actions workflow builds and deploys the site when changes are pushed to `main`. To build locally:
+
 ```bash
 npm run build
-# Publiez le dossier dist/ sur votre branche gh-pages
 ```

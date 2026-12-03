@@ -10,8 +10,8 @@ export default function Formation() {
     <section id="formation" aria-labelledby="formation-heading">
       <div className="section-wrap">
         <FadeIn>
-          <Eyebrow>02 — Formation</Eyebrow>
-          <SectionHeading id="formation-heading">Parcours académique</SectionHeading>
+          <Eyebrow>02 — Education</Eyebrow>
+          <SectionHeading id="formation-heading">Education &amp; Academic Background</SectionHeading>
         </FadeIn>
 
         <ol style={{ listStyle:"none", display:"flex", flexDirection:"column", gap:".75rem" }}>

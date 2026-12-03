@@ -14,7 +14,7 @@ export default function VideoReel() {
 
   return (
     <section
-      aria-label="Vidéo de présentation"
+      aria-label="Introduction video"
       style={{ padding: "5rem 0", background: "var(--bg)", borderTop: "1px solid rgba(56,189,248,.05)" }}
     >
       <div style={{ maxWidth: 1040, margin: "0 auto", padding: "0 clamp(1.25rem,6vw,4.5rem)" }}>
@@ -27,7 +27,7 @@ export default function VideoReel() {
             display: "flex", alignItems: "center", gap: ".6rem",
           }}>
             <span style={{ display: "inline-block", width: 16, height: 1, background: "var(--accent)", opacity: .4 }} />
-            Présentation
+            Introduction
           </p>
 
           {/* Video card */}
@@ -47,10 +47,10 @@ export default function VideoReel() {
               loop
               playsInline
               style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
-              aria-label="Vidéo de présentation de Naji Youssef"
+              aria-label="Introduction video of Naji Youssef"
             >
               <source src="/intro.mp4" type="video/mp4" />
-              Votre navigateur ne supporte pas la lecture vidéo.
+              Your browser does not support video playback.
             </video>
 
             {/* Dark gradient overlay — bottom */}
@@ -80,14 +80,14 @@ export default function VideoReel() {
                   fontFamily: "var(--font-mono)", fontSize: ".65rem",
                   letterSpacing: ".08em", textTransform: "uppercase", color: "rgba(255,255,255,.5)",
                 }}>
-                  Étudiant Ingénieur · Big Data & AI
+                  Engineering Student · Big Data &amp; AI
                 </p>
               </div>
 
               {/* Mute toggle */}
               <button
                 onClick={toggleMute}
-                aria-label={muted ? "Activer le son" : "Couper le son"}
+                aria-label={muted ? "Turn sound on" : "Turn sound off"}
                 style={{
                   background: "rgba(255,255,255,.1)",
                   border: "1px solid rgba(255,255,255,.15)",
