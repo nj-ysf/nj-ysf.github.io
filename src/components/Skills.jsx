@@ -11,8 +11,8 @@ export default function Skills() {
     <section id="skills" aria-labelledby="skills-heading">
       <div className="section-wrap">
         <FadeIn>
-          <Eyebrow>03 — Compétences</Eyebrow>
-          <SectionHeading id="skills-heading">Savoir-faire techniques</SectionHeading>
+          <Eyebrow>04 — Skills</Eyebrow>
+          <SectionHeading id="skills-heading">Technical Skills</SectionHeading>
         </FadeIn>
 
         {/* Category tabs — blue selected → gold hover */}
@@ -43,8 +43,8 @@ export default function Skills() {
         {/* Languages — interactive bars */}
         <FadeIn delay={220}>
           <div style={{ marginTop:"2.5rem", padding:"1.5rem 1.75rem", background:"rgba(56,189,248,.02)", border:"1px solid rgba(56,189,248,.08)", borderRadius:"var(--radius)" }}>
-            <p style={{ fontFamily:"var(--font-mono)", fontSize:".65rem", letterSpacing:".14em", textTransform:"uppercase", color:"var(--accent)", marginBottom:"1.25rem" }}>Langues</p>
-            <table style={{ width:"100%", borderCollapse:"collapse" }} aria-label="Langues parlées">
+            <p style={{ fontFamily:"var(--font-mono)", fontSize:".65rem", letterSpacing:".14em", textTransform:"uppercase", color:"var(--accent)", marginBottom:"1.25rem" }}>Languages</p>
+            <table style={{ width:"100%", borderCollapse:"collapse" }} aria-label="Spoken languages">
               <tbody>
                 {languages.map((l, i) => {
                   const h = langHover === i;

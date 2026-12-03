@@ -3,63 +3,94 @@ export const PHOTO = "data:image/png;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUND
 
 export const profile = {
   name:      "Naji Youssef",
-  role:      "Étudiant Ingénieur · Big Data & Cloud Computing",
-  subtitle:  "ENSET Mohammedia · El Jadida, Maroc",
+  role:      "Engineering Student · Big Data & Cloud Computing",
+  subtitle:  "ENSET Mohammedia · El Jadida, Morocco",
   email:     "najiy514@gmail.com",
   phone:     "06 84 70 61 56",
   github:    { label: "github.com/nj-ysf",  url: "https://github.com/nj-ysf" },
   linkedin:  { label: "Youssef Naji",        url: "https://www.linkedin.com/in/youssef-naji-5b32b4352/" },
-  instagram: { label: "@https.usf",          url: "https://www.instagram.com/https.usf?igsh=NDEzZnk3Y3Z5YnJj" },
-  Facebook: { label: "fb:youssef",          url: "https://www.facebook.com/share/1BK9ctBfpt/" },
 
   available: true,
-  about: "Étudiant en 1ʳᵉ année du cycle ingénieur en Big Data & Cloud Computing à l\'ENSET Mohammedia. Titulaire d\'une licence en bases de données et développement. Passionné par l\'intelligence artificielle et l\'analyse de données — je recherche un stage pour contribuer à des projets concrets et innovants.",
+  about: "Second-year engineering student in Big Data & Cloud Computing at ENSET Mohammedia, holding a Bachelor's degree in Database and Software Development. Freelance Web Developer with experience in designing and developing modern web applications. Passionate about Artificial Intelligence, Web Development, and emerging technologies. Rigorous, curious, and highly motivated, with a strong willingness to learn and contribute to challenging projects.",
   stats: [
-    { n: 5,  suffix: "+", label: "Projets"     },
-    { n: 3,  suffix: "",  label: "Langues"      },
+    { n: 11, suffix: "+", label: "Projects"    },
+    { n: 3,  suffix: "",  label: "Languages"   },
     { n: 10, suffix: "+", label: "Technologies" },
   ],
 };
 
 export const formation = [
-  { year:"En cours", degree:"Diplôme d\'Ingénieur", field:"Big Data & Cloud Computing",             school:"ENSET Mohammedia",                          note:"1ʳᵉ année du cycle ingénieur en Ingénierie Informatique" },
-  { year:"2024",     degree:"Licence",               field:"Bases de données et Développement",      school:"Université Chouaib Doukkali, El Jadida",     note:"Spécialisation en conception et développement de systèmes" },
-  { year:"2022",     degree:"DEUG",                  field:"Sciences Mathématiques et Informatique", school:"Université Chouaib Doukkali, El Jadida",     note:"Fondamentaux en mathématiques et informatique" },
-  { year:"2020",     degree:"Baccalauréat",           field:"Sciences Physiques",                     school:"Lycée Moulay Abdellah, El Jadida",           note:"Mention Bien" },
+  { year:"In Progress", degree:"Engineering Degree",        field:"Big Data & Cloud Computing",           school:"ENSET Mohammedia",                         note:"Second year of the engineering program in Computer Engineering" },
+  { year:"2024",        degree:"Bachelor's Degree",         field:"Database and Software Development",    school:"Chouaib Doukkali University, El Jadida",   note:"Specialization in systems design and development" },
+  { year:"2022",        degree:"DEUG (University Diploma)", field:"Mathematics and Computer Science",      school:"Chouaib Doukkali University, El Jadida",   note:"Foundations in mathematics and computer science" },
+  { year:"2020",        degree:"High School Diploma",       field:"Physical Sciences",                    school:"Moulay Abdellah High School, El Jadida",    note:"Graduated with honors" },
+];
+
+export const experience = [
+  {
+    role: "AI Engineer Intern",
+    organization: "ADNC Group",
+    period: "17/07/2026 - 02/08/2026",
+    points: [
+      "Integrated AI solutions into a real-world project in a production environment.",
+      "Contributed to the implementation and integration of AI-based functionalities.",
+      "Worked on integrating AI components into an existing software system.",
+    ],
+  },
+  {
+    role: "Backend Engineer Intern",
+    organization: "IT Department - Province of El Jadida",
+    period: "01/07/2025 - 15/07/2025",
+    points: [
+      "Developed backend functionalities using Django.",
+      "Contributed to the development of web application backend services.",
+      "Implemented backend features and application logic using Django.",
+    ],
+  },
 ];
 
 export const skills = {
-  "Langages":          ["Python","Java","JavaScript","PHP","C","HTML/CSS"],
-  "IA & Data Science": ["Machine Learning","PyTorch","OpenCV","Dlib","Q-Learning","DQN","QMIX"],
-  "Backend & BDD":     ["J2EE","API REST","MySQL","Oracle","Java Swing"],
-  "DevOps & Outils":   ["Git","GitHub","SUMO"],
-  "Soft Skills":       ["Résolution de problèmes","Travail en équipe","Apprentissage rapide"],
+  "Languages":             ["Python","Java","JavaScript","PHP","C","HTML/CSS"],
+  "AI & Data Science":     ["Machine Learning","PyTorch","OpenCV","Pandas","numpy","matplotlib","seaborn","LangChain","LangGraph"],
+  "Backend & Databases":   ["J2EE","REST APIs","Django","Redis","MongoDB","MySQL","Oracle","Java Swing"],
+  "DevOps & Tools":        ["Git","GitHub","Docker"],
+  "Soft Skills":           ["Problem-solving","Teamwork","Fast learner"],
 };
 
 export const skillColors = {
-  "Langages":          "default",
-  "IA & Data Science": "blue",
-  "Backend & BDD":     "default",
-  "DevOps & Outils":   "green",
-  "Soft Skills":       "violet",
+  "Languages":           "default",
+  "AI & Data Science":   "blue",
+  "Backend & Databases": "default",
+  "DevOps & Tools":      "green",
+  "Soft Skills":         "violet",
 };
 
 export const projects = [
-  { title:"Optimisation feux de circulation",   desc:"Algorithmes intelligents (Q-Learning, DQN, QMIX) pour optimiser les feux via simulations SUMO et PyTorch.", tags:["PyTorch","Q-Learning","DQN","SUMO"], year:"2024" },
-  { title:"Détection de genre — Vision",        desc:"Modèle de vision par ordinateur identifiant le genre d\'une personne à partir d\'images faciales.",        tags:["OpenCV","Dlib","Python"],            year:"2023" },
-  { title:"App Restaurant Java",                desc:"Gestion des plats, génération de factures, notifications e-mail et chatbot intégré.",                         tags:["Java Swing","SMTP","Chatbot"],       year:"2023" },
-  { title:"Détection inondations",              desc:"Système intelligent d\'alerte précoce basé sur l\'analyse de données environnementales.",                    tags:["Python","ML","Data Analysis"],       year:"2023" },
-  { title:"Gestion sécurisée de données",       desc:"Application sécurisée avec authentification et chiffrement pour données sensibles.",                          tags:["Authentification","Chiffrement","BDD"],year:"2022"},
+  { title:"NOVA - Hybrid AI Chat Platform", desc:"Multi-project AI chat platform combining local Ollama inference, Gemini, permission-aware retrieval, and policy-controlled automatic routing. Local inference is the default; external inference is used only when authorized. Jev may recommend local or external inference, while the application makes the final decision through deterministic project, identity, classification, availability, and quota rules.", tags:["Ollama","Gemini","Permission-aware retrieval","Policy-based routing","AI chat"], repo:"https://github.com/nj-ysf/-nova-hybrid-ai", year:"2026" },
+  { title:"Real-Time E-commerce RAG", desc:"Natural-language, multilingual product search over a live e-commerce catalog. PostgreSQL changes flow through Debezium and Apache Kafka into a vector index within seconds. Answers are grounded in the current catalog and quote live prices and stock directly from the database.", tags:["PostgreSQL CDC","Debezium","Apache Kafka","Vector search","RAG","Multilingual search"], repo:"https://github.com/nj-ysf/realtime-rag", year:"AI project" },
+  { title:"MANTOUJI - Local Products Promotion Platform", desc:"Professional platform for promoting Moroccan local products, improving traceability, and connecting cooperatives with consumers. The project includes field research supported by bilingual Arabic/French NLP analysis to identify needs around traceability, review reliability, digital presence, and market access. Built with a modern architecture: documented FastAPI REST API with Swagger, Next.js / React frontend, PostgreSQL persistence with SQLAlchemy, and UML modeling.", tags:["Next.js","React","TypeScript","Tailwind CSS","FastAPI","SQLAlchemy","PostgreSQL","Swagger"], repo:"https://github.com/iamsernine/mantouji_backend", year:"Professional Project" },
+  { title:"Barber Analyzer - AI Vision Metadata Pipeline", desc:"AI vision pipeline for BarberChat that turns a haircut photo into multilingual search metadata. It uses Google Gemini 2.5 Flash with a constrained JSON schema, quality validation, keywords in English, French, Modern Standard Arabic, Darija, and Arabizi, plus a reliable fallback flow for backend integration.", tags:["Python","Gemini 2.5 Flash","google-genai","Docker","JSON Schema","AI Vision","Django","Celery"], repo:"https://github.com/nj-ysf/Keywords_geniration", year:"AI project" },
+  { title:"Traffic Light Optimization",          desc:"Intelligent traffic light optimization using Q-Learning, DQN, and QMIX algorithms with SUMO simulations and PyTorch.", tags:["PyTorch","Q-Learning","DQN","SUMO"],repo:"https://github.com/nj-ysf" ,  year:"2024" },
+  { title:"FRS-Face-Recognition-System",        desc:"A comprehensive face recognition system built with Python, dlib, and OpenCV. This project implements real-time face detection and recognition capabilities, designed for attendance tracking and presence management systems.",        tags:["OpenCV","Dlib","Python" ] ,repo:"https://github.com/nj-ysf",            year:"2023" },
+  { title:"Java Restaurant Management App",     desc:"Restaurant management desktop application for managing dishes, generating invoices, sending email notifications, and using an integrated chatbot.",                         tags:["Java Swing","SMTP","Chatbot"],     repo:"https://github.com/nj-ysf"  ,   year:"2023" },
+  { title:"Flood Detection",                    desc:"Intelligent early-warning system for flood detection based on environmental data analysis.",                    tags:["Python","ML","Data Analysis"],    repo:"https://github.com/nj-ysf" ,    year:"2023" },
+  { title:"Secure Digital Vault",                desc:"Secure web application that encrypts messages with AES-256 and hides them inside images using LSB steganography, then extracts and decrypts them while evaluating image quality with MSE and PSNR.",                          tags:["Python","Streamlit","numpy" , "Pillow"],repo:"https://github.com/nj-ysf",year:"2026"},
+   { title:"Emirati Elegance — Full Website",    desc:"Multi-page website for a fictional Emirati haute couture brand, built with HTML5, CSS3, and vanilla JavaScript without any framework.",                          tags:["HTML5","CSS3", "JavaScript"], repo:"https://github.com/nj-ysf" ,year:"2024"},
+   { title:"Machine Learning Projects",          desc:"Collection of mini-projects focused on applying core Machine Learning concepts through practical implementations.",                          tags:["Linear Regression","Polynomial Regression", "Logistic Regression" , "K-Nearest Neighbors (KNN)" , "Support Vector Machine (SVM)" , "Decision Tree"], repo:"https://github.com/nj-ysf/ML_learning" ,year:"2026"},
 ];
 
+
+
 export const languages = [
-  { lang:"Arabe",    level:"Langue maternelle",   score:5 },
-  { lang:"Français", level:"Bon niveau technique", score:4 },
-  { lang:"Anglais",  level:"Bon niveau technique", score:4 },
+  { lang:"Arabic",  level:"Native",                           score:5 },
+  { lang:"English", level:"Good technical proficiency",       score:4 },
+  { lang:"French",  level:"Good technical proficiency",       score:4 },
+ 
 ];
 
 export const activities = [
-  { title:"Leader — Cellule Organisation, LDX Club", org:"ENSET Mohammedia", desc:"Supervision et coordination des activités, planification d\'événements et encadrement des membres." },
-  { title:"Responsable Développement — Club Sportif", org:"Université Cty",   desc:"Création d\'applications internes, gestion des annonces et communication avec les membres." },
-  { title:"Hackathons & Événements Tech",             org:"Divers",           desc:"Participation active à des hackathons, ateliers techniques et événements universitaires." },
+  { title:"AWS Cloud Club Tech Lead", org:"ENSET Mohammedia", desc:"Tech Lead at AWS Cloud Club, ENSET Mohammedia." },
+  { title:"Events Committee Lead — LDX Club", org:"ENSET Mohammedia", desc:"Coordinated club activities, planned events, and guided members." },
+  { title:"Development Lead — Sports Club", org:"University Cty", desc:"Created internal applications, managed announcements, and communicated with members." },
+  { title:"Hackathons & Tech Events", org:"Various", desc:"Actively participated in hackathons, technical workshops, and university events." },
 ];
